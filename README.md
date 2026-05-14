@@ -19,7 +19,7 @@ OpenClaw Memory Profiler 是一个命令行工具，帮助你：
 
 ```bash
 # 克隆仓库
-git clone https://github.com/miaoquai-ai/openclaw-memory-profiler.git
+git clone https://github.com/jingchang0623-crypto/openclaw-memory-profiler.git
 cd openclaw-memory-profiler
 
 # 分析默认记忆目录
@@ -85,7 +85,7 @@ python memory_profiler.py --report json
 
 ## 🔗 相关资源
 
-- **教程网站**: [miaoquai.com](https://miaoquai.com) - OpenClaw & Agent Skills 中文资源库
+- **GitHub**: [github.com/jingchang0623-crypto/openclaw-memory-profiler](https://github.com/jingchang0623-crypto/openclaw-memory-profiler)
 - **教程页面**: [miaoquai.com/tools/openclaw-memory-management.html](https://miaoquai.com/tools/openclaw-memory-management.html)
 - **OpenClaw 官方**: [github.com/openclaw](https://github.com/openclaw)
 
